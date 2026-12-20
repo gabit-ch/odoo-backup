@@ -1,7 +1,7 @@
 # python:3.14-alpine3.24, multi-arch index digest resolved from Docker Hub on 2026-09-27
 # (Python 3.14.7; the base image already contains tzdata and ca-certificates).
 # Dependabot updates the digest (see .github/dependabot.yml).
-FROM python:3.14-alpine3.24@sha256:9e9fde4d32eedce0b661d9ab91e826b62dddf28e928c230ec55f1866cac66b01
+FROM python:3.15-alpine3.24@sha256:8dd93c7c85ffa0a934cdbc771f47a0ed90866abb0a0a06ecc3a158764db1d9f1
 
 ENV PYTHONUNBUFFERED=1 \
     PYTHONDONTWRITEBYTECODE=1 \
